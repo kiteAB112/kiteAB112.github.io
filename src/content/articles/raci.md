@@ -1,5 +1,5 @@
 ---
-title: "RACI 职责矩阵"
+title: "RACI Responsibility Matrix"
 description: "记录信息安全治理中的职责和权限分工。"
 published: 2026-12-06
 tags: [Compliance]

@@ -1,5 +1,5 @@
 ---
-title: "风险评估与处置"
+title: "Risk Assessment and Treatment"
 description: "从风险评估准则走到风险处置、差距分析与管理汇报。"
 published: 2026-12-06
 tags: [Compliance]

@@ -1,5 +1,5 @@
 ---
-title: "DE & OE：控制有效性测试"
+title: "DE & OE: Control Effectiveness Testing"
 description: "用离职账号管理理解控制的设计有效性与运行有效性，记录测试方法和工作底稿。"
 published: 2026-12-07
 tags: [Compliance]

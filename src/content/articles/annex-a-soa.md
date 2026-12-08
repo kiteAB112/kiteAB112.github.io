@@ -1,5 +1,5 @@
 ---
-title: "附录 A 与适用性声明"
+title: "Annex A and the Statement of Applicability"
 description: "记录控制措施的选择、适用性声明与审查。"
 published: 2026-12-06
 tags: [Compliance]
